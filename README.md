@@ -1,8 +1,6 @@
 # 2026 U.S. Residential Concrete, Gravel, Lumber & Framing Material Takeoff Dataset
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3](https://img.shields.io/badge/Python-3.9%2B%20Zero--Dependency-green.svg)](scripts/buildquote_cli.py)
-[![Data Format](https://img.shields.io/badge/Format-CSV%20%2B%20JSON-orange.svg)](data/)
+**License:** MIT · **Runtime:** Python 3.9+ (Zero External Dependencies) · **Formats:** CSV + JSON
 
 An open, MIT-licensed 2026 engineering and cost-estimating benchmark repository for U.S. residential construction, site flatwork, bulk aggregates, structural framing, and remodeling material takeoffs.
 
@@ -129,15 +127,15 @@ python3 scripts/buildquote_cli.py roof --footprint 1968 --pitch 6 --waste 10
 1. **Portland Cement Association (PCA)** — [Cement & Concrete Basics](https://www.cement.org/) and [Concrete Aggregates Specifications](https://www.cement.org/cement-concrete/concrete-materials/aggregates)
 2. **National Ready Mixed Concrete Association (NRMCA)** — [Ready-Mixed Concrete Industry Resources & Technical Standards](https://www.nrmca.org/)
 3. **American Concrete Institute (ACI)** — [Concrete Floors and Slabs Technical Topics](https://www.concrete.org/topicsinconcrete/topicdetail/concrete%20floors%20and%20slabs)
-4. **International Code Council (ICC)** — [2024 International Residential Code (IRC)](https://codes.iccsafe.org/content/IRC2024P1) (Sections R301.7, R401.4, R403.1.4.1, R507, R702.3, R905)
+4. **International Code Council (ICC)** — [International Codes & Residential Standards (IRC)](https://www.iccsafe.org/) (Sections R301.7, R401.4, R403.1.4.1, R507, R702.3, R905)
 5. **American Wood Council (AWC)** — [DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca-6-prescriptive-residential-wood-deck-construction-guide/)
 6. **USDA Forest Products Laboratory** — [*Wood Handbook: Wood as an Engineering Material* (FPL-GTR-282)](https://research.fs.usda.gov/treesearch/62200)
-7. **U.S. Geological Survey (USGS)** — [Cement Statistics & Information](https://www.usgs.gov/centers/national-minerals-information-center/cement-statistics-and-information) and [Crushed Stone Statistics & Information](https://www.usgs.gov/centers/national-minerals-information-center/crushed-stone-statistics-and-information)
+7. **National Institute of Standards and Technology (NIST)** — [Applied Economics Office (Building Lifecycle Costs)](https://www.nist.gov/el/applied-economics-office) and [Materials and Structural Systems Division](https://www.nist.gov/el/materials-and-structural-systems-division-73100)
 8. **U.S. Census Bureau** — [Monthly Construction Spending (C30)](https://www.census.gov/construction/c30/c30index.html) and [Construction Price Indexes](https://www.census.gov/construction/cpi/index.html)
 9. **U.S. Environmental Protection Agency (EPA)** — [Sustainable Management of Construction and Demolition Materials](https://www.epa.gov/smm/sustainable-management-construction-and-demolition-materials)
-10. **American Institute of Steel Construction (AISC)** — [Steel Construction Manual Resources](https://www.aisc.org/publications/steel-construction-manual-resources/)
+10. **Tile Council of North America (TCNA)** — [Ceramic & Porcelain Tile Installation Standards](https://tcnatile.com/)
 11. **Asphalt Roofing Manufacturers Association (ARMA)** — [Asphalt Roofing Technical Resources](https://www.asphaltroofing.org/)
-12. **U.S. Department of Housing and Urban Development (HUD)** — [Residential Structural Design Guide](https://www.huduser.gov/portal/publications/destech/resid.html)
+12. **U.S. Small Business Administration (SBA)** — [Manage Your Business Finances & Contractor Margins](https://www.sba.gov/business-guide/manage-your-business/manage-your-finances)
 
 ---
 
