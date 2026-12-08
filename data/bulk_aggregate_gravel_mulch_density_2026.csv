@@ -1,0 +1,11 @@
+material_id,material_name,tons_per_yd3,lbs_per_cuft,kg_per_m3,recommended_compaction_waste_pct,default_price_per_ton_usd,equivalent_price_per_yd3_usd,retail_bag_cuft,bags_per_yd3,bag_label,coverage_sqft_at_2in_per_yd3,coverage_sqft_at_4in_per_yd3,coverage_sqft_at_4in_per_us_ton,dump_truck_capacity_tons,default_delivery_fee_usd
+crushed-gravel,#57 Crushed Gravel / Driveway Stone,1.4,103.7,1661.2,15.0,48.0,67.2,0.5,54,0.5 cu ft (50 lb) bags,162.0,81.0,57.9,14.0,125.0
+crusher-run,Crusher Run / ABC Road Base (#21A),1.45,107.4,1720.5,15.0,44.0,63.8,0.5,54,0.5 cu ft (50 lb) bags,162.0,81.0,55.9,14.0,125.0
+pea-gravel,Pea Gravel (3/8 in),1.35,100.0,1601.8,10.0,54.0,72.9,0.5,54,0.5 cu ft (50 lb) bags,162.0,81.0,60.0,14.0,125.0
+decomposed-granite,Decomposed Granite (DG),1.5,111.1,1779.8,15.0,62.0,93.0,0.5,54,0.5 cu ft bags,162.0,81.0,54.0,14.0,135.0
+asphalt-hot-mix,Hot-Mix Asphalt Paving,2.02,149.6,2396.8,10.0,118.0,238.36,0.45,60,50 lb cold-patch bags,162.0,81.0,40.1,16.0,175.0
+masonry-sand,Washed Concrete / Paver Leveling Sand,1.35,100.0,1601.8,10.0,44.0,59.4,0.5,54,0.5 cu ft (50 lb) sand bags,162.0,81.0,60.0,14.0,125.0
+topsoil,Screened Topsoil / Fill Dirt,1.15,85.2,1364.5,12.0,38.0,43.7,1.0,27,1 cu ft (40 lb) soil bags,162.0,81.0,70.4,14.0,125.0
+hardwood-mulch,Shredded Hardwood Mulch,0.4,29.6,474.6,10.0,95.0,38.0,2.0,14,2 cu ft mulch bags,162.0,81.0,202.5,10.0,95.0
+river-rock,Decorative River Rock (1-3 in),1.38,102.2,1637.4,10.0,78.0,107.64,0.5,54,0.5 cu ft (50 lb) stone bags,162.0,81.0,58.7,14.0,135.0
+fill-sand,Bank-Run Fill Sand / Sub-Base Sand,1.3,96.3,1542.5,12.0,34.0,44.2,0.5,54,0.5 cu ft (50 lb) bags,162.0,81.0,62.3,14.0,125.0

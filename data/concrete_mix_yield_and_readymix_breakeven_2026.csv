@@ -1,0 +1,13 @@
+order_volume_yd3,billed_volume_yd3,volume_cuft,volume_m3,wet_weight_us_tons,bags_40lb,bags_50lb,bags_60lb,bags_80lb,bagged_80lb_material_usd,bagged_60lb_material_usd,readymix_material_usd,short_load_fee_usd,readymix_delivered_usd,readymix_effective_usd_per_yd3,readymix_with_line_pump_usd,savings_readymix_vs_80lb_bags_usd,mixer_truck_loads_10yd,slab_4in_coverage_sqft,rebar_no4_18in_oc_lin_ft,rebar_no4_16in_oc_lin_ft,recommended_procurement_method
+0.5,0.5,13.5,0.382,1.01,45,36,30,23,155.25,163.5,84.0,225.0,309.0,618.0,1059.0,-153.75,1,40.5,59,63,Bagged dry-mix (80 lb or 60 lb)
+1.0,1.0,27.0,0.765,2.02,90,72,60,45,303.75,327.0,168.0,225.0,393.0,393.0,1143.0,-89.25,1,81.0,118,126,Bagged dry-mix (80 lb or 60 lb)
+1.5,1.5,40.5,1.147,3.04,135,108,90,68,459.0,490.5,252.0,225.0,477.0,318.0,1227.0,-18.0,1,121.5,177,189,Bagged dry-mix (80 lb or 60 lb)
+2.0,2.0,54.0,1.529,4.05,180,144,120,90,607.5,654.0,336.0,225.0,561.0,280.5,1311.0,46.5,1,162.0,235,252,Towable 1-yd buggy or short-load ready-mix
+2.5,2.5,67.5,1.911,5.06,225,180,150,113,762.75,817.5,420.0,225.0,645.0,258.0,1395.0,117.75,1,202.5,294,314,Short-load ready-mix truck (beats bags on cost & strength)
+3.0,3.0,81.0,2.294,6.08,270,216,180,135,911.25,981.0,504.0,225.0,729.0,243.0,1479.0,182.25,1,243.0,353,377,Short-load ready-mix truck (beats bags on cost & strength)
+4.0,4.0,108.0,3.058,8.1,360,288,240,180,1215.0,1308.0,672.0,225.0,897.0,224.25,1647.0,318.0,1,324.0,470,503,Short-load ready-mix truck (beats bags on cost & strength)
+5.0,5.0,135.0,3.823,10.12,450,360,300,225,1518.75,1635.0,840.0,0.0,840.0,168.0,1590.0,678.75,1,405.0,588,628,Standard ready-mix dispatch (no short-load surcharge)
+6.0,6.0,162.0,4.587,12.15,540,432,360,270,1822.5,1962.0,1008.0,0.0,1008.0,168.0,1758.0,814.5,1,486.0,705,754,Standard ready-mix dispatch (no short-load surcharge)
+8.0,8.0,216.0,6.116,16.2,720,576,480,360,2430.0,2616.0,1344.0,0.0,1344.0,168.0,2094.0,1086.0,1,648.0,940,1005,Standard ready-mix dispatch (no short-load surcharge)
+10.0,10.0,270.0,7.646,20.25,900,720,600,450,3037.5,3270.0,1680.0,0.0,1680.0,168.0,2430.0,1357.5,1,810.0,1175,1256,Standard ready-mix dispatch (no short-load surcharge)
+12.0,12.0,324.0,9.175,24.3,1080,864,720,540,3645.0,3924.0,2016.0,0.0,2016.0,168.0,2766.0,1629.0,2,972.0,1410,1507,Standard ready-mix dispatch (no short-load surcharge)
