@@ -91,4 +91,4 @@ Always verify structural beam spans, footing pads, frost depths, and ledger conn
 
 - **[2026 Verified 500 Paid Micro-SaaS Database](https://windseed.app/niche-database?from=gh-concrete-dataset)** — Live pricing tiers, billing models & backlink signals (25-row free preview + CSV/JSON).
 - **[2026 Verified 300 Paid Chrome Extensions & iOS Apps](https://windseed.app/app-niches-database?from=gh-concrete-dataset)** — Paid extensions & US paid iOS apps with 60 under-4.2★ opportunity gaps.
-- **[WindSeed All-Access Pro ($9 One-Time)](https://windseed.app/pricing?from=gh-concrete-dataset)** — Early-bird lifetime pass unlocking Pro exports across 35+ local web tools and both 2026 CSV databases.
+- **[WindSeed All-Access Pro ($19/mo or $74.25/yr)](https://windseed.app/pricing?from=gh-concrete-dataset)** — Unlocks Pro exports across 128 local web tools plus both 2026 CSV databases ($12 one-time standalone each).
